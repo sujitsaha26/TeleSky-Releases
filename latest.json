@@ -1,0 +1,10 @@
+{
+  "versionCode": 4,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
+  "sha256": "9deff4244445dcc5f396938c7c018825788d98d6f470fd1ec51cf25bfd8eb17c",
+  "changelog": [
+    "TeleSky 2.2.0 stable signed release.",
+    "Prepares the app for compatible in-app updates."
+  ]
+}
