@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "2.2.1",
+  "versionCode": 6,
+  "versionName": "2.2.2",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "2b692ed3f0524bcc1674f0dd1a4487112f8a7b594af6d56e0cf26b9cf57f4e52",
+  "sha256": "78bc55ed8f276ebce0d3e7bfa492183b4e432dbeac6c8aefffcd86cb2c8654dc",
   "changelog": [
-    "TeleSky 2.2.1 UI spacing refinement.",
-    "Slightly extends the greeting area upward and compacts library category cards."
+    "TeleSky 2.2.2 adds automatic in-app update alerts.",
+    "Keeps the 2.2.1 greeting and compact library layout, and checks for new updates on app launch."
   ]
 }
