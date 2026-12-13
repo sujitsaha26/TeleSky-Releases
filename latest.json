@@ -2,7 +2,7 @@
   "versionCode": 12,
   "versionName": "2.2.8",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "afc973cf950d5f87c6070759e593c075427af18b03844ac74efc3b090a02c9da",
+  "sha256": "e21bb3528e06a4df9cf20c3aa6229178a9e53669188cfcc856b0eaf6e45bef0d",
   "changelog": [
     "TeleSky 2.2.8 pauses photo previews outside the Photos tab and resumes the remaining queue when Photos is reopened.",
     "Keeps automatic in-app update alerts and the existing greeting and compact library layout."
