@@ -2,7 +2,7 @@
   "versionCode": 14,
   "versionName": "2.2.10",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "8834ecb3bfc245d616ae313ec0b45a6e874ee4a31b45edc5473957f3ddf83c70",
+  "sha256": "ce3b7356ae360bf33285636cfe1c86913ee393db4c05fee5cd0ff30b441d17f2",
   "changelog": [
     "TeleSky 2.2.10 isolates photo preview downloads by selected Telegram channel and releases stale queue slots when channels change.",
     "Uses Telegram document thumbnails for image files when available, avoiding full multi-megabyte downloads for gallery previews.",
