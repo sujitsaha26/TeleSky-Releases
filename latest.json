@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "2.2.12",
+  "versionCode": 17,
+  "versionName": "2.2.13",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "50bc7fe735a7ea9414dbfecb283e261f386c6c5c84b26b3425187677186180fb",
+  "sha256": "eebc0bf8b1b8eaca439b0c0eac0f5afa153c97f3cf2aaf0b2fbdc0f15c0ab472",
   "changelog": [
-    "Dashboard Refresh now rebuilds the complete selected Telegram channel file index.",
-    "Full channel scans resume from saved checkpoints if the app closes during synchronization."
+    "Photo thumbnails now sync in both All and Photos views, and opening a photo loads its full-resolution image.",
+    "Pull-to-refresh gestures are disabled; the Dashboard Refresh button performs a full channel reload."
   ]
 }
