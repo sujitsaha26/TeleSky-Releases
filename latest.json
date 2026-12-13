@@ -2,7 +2,7 @@
   "versionCode": 20,
   "versionName": "2.2.16",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "351b073fbf4145f491231cc0d9fbc8a7d6c4df297e31478784205923e8e8883d",
+  "sha256": "073846fea418acdbd1e4cebc6251617d7e78705d04e31d315482b8781cb30d9c",
   "changelog": [
     "Improves in-app APK update downloads with explicit Wi-Fi/mobile network handling.",
     "Shows clearer pending, paused, and failed download reasons in the updater.",
