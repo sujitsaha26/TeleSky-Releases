@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "2.2.15",
+  "versionCode": 20,
+  "versionName": "2.2.16",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "7337010f64de7bf21d61209c36357c8171f17fc4d0217b31ef8c220cb7e928c2",
+  "sha256": "351b073fbf4145f491231cc0d9fbc8a7d6c4df297e31478784205923e8e8883d",
   "changelog": [
-    "Photo thumbnails now sync in both All and Photos views, and opening a photo loads its full-resolution image.",
-    "Pull-to-refresh gestures are disabled; the Dashboard Refresh button performs a full channel reload.",
-    "Video playback now opens fullscreen, supports automatic sensor rotation, and restores the previous screen orientation when closed."
+    "Improves in-app APK update downloads with explicit Wi-Fi/mobile network handling.",
+    "Shows clearer pending, paused, and failed download reasons in the updater.",
+    "Includes all features and fixes from TeleSky 2.2.15."
   ]
 }
