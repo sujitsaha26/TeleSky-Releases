@@ -1,10 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "2.2.13",
+  "versionCode": 18,
+  "versionName": "2.2.14",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "eebc0bf8b1b8eaca439b0c0eac0f5afa153c97f3cf2aaf0b2fbdc0f15c0ab472",
+  "sha256": "e1bd3fe33f8578b0135fb3d0b9c188c4b8a979c4f17af27b1230e94c458c1b20",
   "changelog": [
     "Photo thumbnails now sync in both All and Photos views, and opening a photo loads its full-resolution image.",
-    "Pull-to-refresh gestures are disabled; the Dashboard Refresh button performs a full channel reload."
+    "Pull-to-refresh gestures are disabled; the Dashboard Refresh button performs a full channel reload.",
+    "Manual update checks bypass cached metadata, and the TeleSky header branding is larger with tighter tagline spacing."
   ]
 }
