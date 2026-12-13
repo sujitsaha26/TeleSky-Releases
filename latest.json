@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "2.2.9",
+  "versionCode": 16,
+  "versionName": "2.2.12",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "dcf9a4bc63b331a5ed0b77f9d63f42e4ad084e68fd9c0f2326b2dcebe8c08de2",
+  "sha256": "50bc7fe735a7ea9414dbfecb283e261f386c6c5c84b26b3425187677186180fb",
   "changelog": [
-    "TeleSky 2.2.9 pauses photo previews outside the Photos tab and resumes the remaining queue when Photos is reopened.",
-    "Keeps automatic in-app update alerts and the existing greeting and compact library layout."
+    "Dashboard Refresh now rebuilds the complete selected Telegram channel file index.",
+    "Full channel scans resume from saved checkpoints if the app closes during synchronization."
   ]
 }
