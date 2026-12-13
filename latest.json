@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "2.2.4",
+  "versionCode": 9,
+  "versionName": "2.2.5",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "835164dbdc933c4d97af7a89032f3348fd9414234218e1c359c21b5362a6dd82",
+  "sha256": "fd5c2052b42ea4d08fa834150d3177b63ef359e546af7eed99cda73cfd179449",
   "changelog": [
-    "TeleSky 2.2.4 improves photo thumbnail synchronization and preview loading.",
+    "TeleSky 2.2.5 improves photo thumbnail throughput and prevents preview queue stalls.",
     "Keeps automatic in-app update alerts and the existing greeting and compact library layout."
   ]
 }
