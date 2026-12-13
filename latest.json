@@ -2,7 +2,7 @@
   "versionCode": 19,
   "versionName": "2.2.15",
   "apkUrl": "https://github.com/sujitsaha26/TeleSky-Releases/releases/latest/download/TeleSky.apk",
-  "sha256": "079859b9d66ba6db2263ef6a70b5d8604e3aaf3fc4bf427ea5b1cf77629c7402",
+  "sha256": "7337010f64de7bf21d61209c36357c8171f17fc4d0217b31ef8c220cb7e928c2",
   "changelog": [
     "Photo thumbnails now sync in both All and Photos views, and opening a photo loads its full-resolution image.",
     "Pull-to-refresh gestures are disabled; the Dashboard Refresh button performs a full channel reload.",
